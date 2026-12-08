@@ -2,6 +2,7 @@ chainalysis
 ===========
 
 Track sanctioned addresses from Chainalysis Oracle.
+
 > **Note:** Chainalysis stopped updating the on-chain Sanctions Oracle contract (`0x40C57923924B5c5c5455c48D93317139ADDaC8fb`) in March 2026. The embedded event index remains useful for historical data; for current sanctions checks across 10 official government lists without an RPC call, see `CheckEagleVirtualSanctioned` in `eaglevirtual.go` (https://eaglevirtual.com/api#chainalysis-migration) or switch to a maintained on-chain oracle.
 
 ```go
